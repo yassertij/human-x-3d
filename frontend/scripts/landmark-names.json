@@ -1,0 +1,162 @@
+{
+  "femur": [
+    ["Head_of_femur", "Head", "Tête"], ["Fovea_for_ligament_of_head_of_femur", "Fovea for the ligament of the head", "Fossette du ligament de la tête"],
+    ["Neck_of_femur", "Neck", "Col"], ["Greater_trochanter", "Greater trochanter", "Grand trochanter"], ["Lesser_trochanter", "Lesser trochanter", "Petit trochanter"],
+    ["Intertrochanteric_line", "Intertrochanteric line", "Ligne intertrochantérique"], ["Intertrochanteric_crest", "Intertrochanteric crest", "Crête intertrochantérique"],
+    ["Trochanteric_fossa", "Trochanteric fossa", "Fosse trochantérique"], ["Gluteal_tuberosity", "Gluteal tuberosity", "Tubérosité glutéale"],
+    ["Linea_aspera", "Linea aspera", "Ligne âpre"], ["Body_of_femur", "Shaft", "Diaphyse (corps)"], ["Adductor_tubercle", "Adductor tubercle", "Tubercule de l'adducteur"],
+    ["Medial_epicondyle_of_femur", "Medial epicondyle", "Épicondyle médial"], ["Lateral_epicondyle_of_femur", "Lateral epicondyle", "Épicondyle latéral"],
+    ["Medial_condyle_of_femur", "Medial condyle", "Condyle médial"], ["Lateral_condyle_of_femur", "Lateral condyle", "Condyle latéral"],
+    ["Intercondylar_fossa", "Intercondylar fossa", "Fosse intercondylaire"], ["Patellar_surface_of_femur", "Patellar surface", "Surface patellaire"]
+  ],
+  "tibia": [
+    ["Medial_condyle_of_tibia", "Medial condyle", "Condyle médial"], ["Lateral_condyle_of_tibia", "Lateral condyle", "Condyle latéral"],
+    ["Intercondylar_eminence", "Intercondylar eminence", "Éminence intercondylaire"], ["Tibial_tuberosity", "Tibial tuberosity", "Tubérosité du tibia"],
+    ["Tubercle_of_iliotibial_tract", "Tubercle of the iliotibial tract", "Tubercule du tractus ilio-tibial"], ["Soleal_line", "Soleal line", "Ligne du muscle soléaire"],
+    ["Anterior_border_of_tibia", "Front edge", "Bord antérieur"], ["Body_of_tibia", "Shaft", "Diaphyse (corps)"],
+    ["Medial_malleolus", "Medial malleolus", "Malléole médiale"], ["Fibular_notch", "Fibular notch", "Incisure fibulaire"]
+  ],
+  "fibula": [
+    ["Head_of_fibula", "Head", "Tête"], ["Neck_of_fibula", "Neck", "Col"], ["Body_of_fibula", "Shaft", "Diaphyse (corps)"],
+    ["Lateral_malleolus", "Lateral malleolus", "Malléole latérale"]
+  ],
+  "hip bone": [
+    ["Acetabulum", "Acetabulum", "Acétabulum (cavité de la hanche)"], ["Iliac_crest", "Iliac crest", "Crête iliaque"],
+    ["Iliac_tubercle", "Iliac tubercle", "Tubercule iliaque"], ["Anterior_superior_iliac_spine", "Anterior superior iliac spine", "Épine iliaque antéro-supérieure"],
+    ["Anterior_inferior_iliac_spine", "Anterior inferior iliac spine", "Épine iliaque antéro-inférieure"],
+    ["Posterior_superior_iliac_spine", "Posterior superior iliac spine", "Épine iliaque postéro-supérieure"],
+    ["Posterior_inferior_iliac_spine", "Posterior inferior iliac spine", "Épine iliaque postéro-inférieure"], ["Iliac_fossa", "Iliac fossa", "Fosse iliaque"],
+    ["Arcuate_line_of_ilium", "Arcuate line", "Ligne arquée"], ["Anterior_gluteal_line", "Anterior gluteal line", "Ligne glutéale antérieure"],
+    ["Posterior_gluteal_line", "Posterior gluteal line", "Ligne glutéale postérieure"], ["Auricular_surface_of_ilium", "Auricular surface", "Surface auriculaire"],
+    ["Greater_sciatic_notch", "Greater sciatic notch", "Grande incisure ischiatique"], ["Lesser_sciatic_notch", "Lesser sciatic notch", "Petite incisure ischiatique"],
+    ["Ischial_spine", "Ischial spine", "Épine ischiatique"], ["Ischial_tuberosity", "Ischial tuberosity", "Tubérosité ischiatique"],
+    ["Iliopubic_eminence", "Iliopubic eminence", "Éminence ilio-pubienne"], ["Superior_pubic_ramus", "Superior pubic ramus", "Branche supérieure du pubis"],
+    ["Inferior_pubic_ramus", "Inferior pubic ramus", "Branche inférieure du pubis"], ["Pecten_pubis", "Pecten pubis", "Pecten du pubis"],
+    ["Pubic_tubercle", "Pubic tubercle", "Tubercule pubien"], ["Pubic_crest", "Pubic crest", "Crête pubienne"],
+    ["Symphysial_surface_of_pubis", "Symphysial surface", "Surface symphysaire"]
+  ],
+  "Sacrum": [
+    ["Promontory", "Promontory", "Promontoire"], ["Ala_of_sacrum", "Ala (wing)", "Aile"], ["Auricular_surface_of_sacrum", "Auricular surface", "Surface auriculaire"],
+    ["Median_sacral_crest", "Median sacral crest", "Crête sacrale médiane"], ["Sacral_hiatus", "Sacral hiatus", "Hiatus sacral"],
+    ["Anterior_sacral_foramina", "Anterior sacral foramina", "Foramens sacraux antérieurs"],
+    ["Posterior_sacral_foramina", "Posterior sacral foramina", "Foramens sacraux postérieurs"]
+  ],
+  "Coccyx": [
+    ["Coccygeal_horn", "Coccygeal horn", "Corne coccygienne"], ["Apex_of_coccyx", "Tip", "Pointe"]
+  ],
+  "humerus": [
+    ["Head_of_humerus", "Head", "Tête"], ["Anatomical_neck_of_humerus", "Anatomical neck", "Col anatomique"],
+    ["Surgical_neck_of_humerus", "Surgical neck", "Col chirurgical"], ["Greater_tubercle", "Greater tubercle", "Grand tubercule"],
+    ["Lesser_tubercle", "Lesser tubercle", "Petit tubercule"], ["Intertubercular_sulcus", "Intertubercular groove", "Sillon intertuberculaire"],
+    ["Deltoid_tuberosity", "Deltoid tuberosity", "Tubérosité deltoïdienne"], ["Radial_groove", "Radial groove", "Sillon du nerf radial"],
+    ["Body_of_humerus", "Shaft", "Diaphyse (corps)"], ["Medial_epicondyle_of_humerus", "Medial epicondyle", "Épicondyle médial"],
+    ["Lateral_epicondyle_of_humerus", "Lateral epicondyle", "Épicondyle latéral"], ["Groove_for_ulnar_nerve", "Groove for the ulnar nerve", "Sillon du nerf ulnaire"],
+    ["Capitulum_of_humerus", "Capitulum", "Capitulum"], ["Trochlea_of_humerus", "Trochlea", "Trochlée"], ["Olecranon_fossa", "Olecranon fossa", "Fosse olécrânienne"],
+    ["Coronoid_fossa", "Coronoid fossa", "Fosse coronoïdienne"]
+  ],
+  "scapula": [
+    ["Acromion", "Acromion", "Acromion"], ["Spine_of_scapula", "Spine", "Épine"], ["Coracoid_process", "Coracoid process", "Processus coracoïde"],
+    ["Glenoid_fossa", "Glenoid cavity", "Cavité glénoïdale"], ["Supraglenoid_tubercle", "Supraglenoid tubercle", "Tubercule supraglénoïdal"],
+    ["Infraglenoid_tubercle", "Infraglenoid tubercle", "Tubercule infraglénoïdal"], ["Supraspinous_fossa", "Supraspinous fossa", "Fosse supra-épineuse"],
+    ["Infraspinous_fossa", "Infraspinous fossa", "Fosse infra-épineuse"], ["Subscapular_fossa", "Subscapular fossa", "Fosse subscapulaire"],
+    ["Superior_angle_of_scapula", "Superior angle", "Angle supérieur"], ["Inferior_angle_of_scapula", "Inferior angle", "Angle inférieur"],
+    ["Medial_border_of_scapula", "Medial border", "Bord médial"], ["Lateral_border_of_scapula", "Lateral border", "Bord latéral"],
+    ["Scapular_notch", "Scapular notch", "Incisure scapulaire"]
+  ],
+  "clavicle": [
+    ["Sternal_end", "Sternal end", "Extrémité sternale"], ["Acromial_end", "Acromial end", "Extrémité acromiale"],
+    ["Conoid_tubercle", "Conoid tubercle", "Tubercule conoïde"], ["Trapezoid_line", "Trapezoid line", "Ligne trapézoïde"],
+    ["Groove_for_subclavius_muscle", "Groove for the subclavius", "Sillon du muscle subclavier"]
+  ],
+  "radius": [
+    ["Head_of_radius", "Head", "Tête"], ["Neck_of_radius", "Neck", "Col"], ["Radial_tuberosity", "Radial tuberosity", "Tubérosité du radius"],
+    ["Pronator_tuberosity", "Pronator tuberosity", "Tubérosité du rond pronateur"], ["Body_of_radius", "Shaft", "Diaphyse (corps)"],
+    ["Radial_styloid_process", "Styloid process", "Processus styloïde"], ["Dorsal_radial_tubercle", "Dorsal tubercle", "Tubercule dorsal"],
+    ["Ulnar_notch", "Ulnar notch", "Incisure ulnaire"]
+  ],
+  "ulna": [
+    ["Olecranon", "Olecranon", "Olécrane"], ["Coronoid_process_of_ulna", "Coronoid process", "Processus coronoïde"],
+    ["Trochlear_notch", "Trochlear notch", "Incisure trochléaire"], ["Radial_notch", "Radial notch", "Incisure radiale"],
+    ["Tuberosity_of_ulna", "Tuberosity", "Tubérosité"], ["Body_of_ulna", "Shaft", "Diaphyse (corps)"], ["Head_of_ulna", "Head", "Tête"],
+    ["Ulnar_styloid_process", "Styloid process", "Processus styloïde"]
+  ],
+  "scaphoid": [
+    ["Tubercle_of_scaphoid_bone", "Tubercle", "Tubercule"]
+  ],
+  "hamate": [
+    ["Hook_of_hamate_bone", "Hook", "Crochet"]
+  ],
+  "calcaneus": [
+    ["Calcaneal_tuberosity", "Tuberosity", "Tubérosité"], ["Sustentaculum_tali", "Sustentaculum tali", "Sustentaculum tali (support du talus)"]
+  ],
+  "talus": [
+    ["Trochlea_of_talus", "Trochlea", "Trochlée"], ["Head_of_talus", "Head", "Tête"], ["Neck_of_talus", "Neck", "Col"],
+    ["Posterior_process_of_talus", "Posterior process", "Processus postérieur"], ["Lateral_process_of_talus", "Lateral process", "Processus latéral"]
+  ],
+  "Navicular": [
+    ["Tuberosity_of_navicular_bone", "Tuberosity", "Tubérosité"]
+  ],
+  "cuboid": [
+    ["Tuberosity_of_cuboid_bone", "Tuberosity", "Tubérosité"]
+  ],
+  "Frontal bone": [
+    ["Glabella", "Glabella", "Glabelle"], ["Supercilliary_arch", "Superciliary arch", "Arcade sourcilière"], ["Frontal_eminence", "Frontal eminence", "Bosse frontale"],
+    ["Zygomatic_process_of_frontal_bone", "Zygomatic process", "Processus zygomatique"], ["Orbital_surface_of_frontal_bone", "Orbital surface", "Surface orbitaire"]
+  ],
+  "parietal bone": [
+    ["Parietal_eminence", "Parietal eminence", "Bosse pariétale"], ["Superior_temporal_line", "Superior temporal line", "Ligne temporale supérieure"],
+    ["Inferior_temporal_line", "Inferior temporal line", "Ligne temporale inférieure"]
+  ],
+  "temporal bone": [
+    ["Mastoid_process", "Mastoid process", "Processus mastoïde"], ["Styloid_process_of_temporal_bone", "Styloid process", "Processus styloïde"],
+    ["Squamous_part_of_temporal_bone", "Squamous part", "Partie squameuse (écaille)"], ["Petrous_part_of_temporal_bone", "Petrous part", "Partie pétreuse (rocher)"],
+    ["Mastoid_notch", "Mastoid notch", "Incisure mastoïdienne"]
+  ],
+  "Occipital bone": [
+    ["External_occipital_protuberance", "External occipital protuberance", "Protubérance occipitale externe"],
+    ["Superior_nuchal_line", "Superior nuchal line", "Ligne nuchale supérieure"], ["Inferior_nuchal_line", "Inferior nuchal line", "Ligne nuchale inférieure"],
+    ["Occipital_condyle", "Occipital condyle", "Condyle occipital"], ["Foramen_magnum", "Foramen magnum", "Foramen magnum (grand trou occipital)"],
+    ["Hypoglossal_canal", "Hypoglossal canal", "Canal du nerf hypoglosse"]
+  ],
+  "Sphenoid bone": [
+    ["Sella_turcica", "Sella turcica", "Selle turcique"], ["Greater_wing", "Greater wing", "Grande aile"], ["Lesser_wing", "Lesser wing", "Petite aile"],
+    ["Optic_canal", "Optic canal", "Canal optique"], ["Foramen_rotundum", "Foramen rotundum", "Foramen rond"], ["Foramen_ovale", "Foramen ovale", "Foramen ovale"],
+    ["Foramen_spinosum", "Foramen spinosum", "Foramen épineux"], ["Lateral_pterygoid_plate", "Lateral pterygoid plate", "Lame latérale du processus ptérygoïde"],
+    ["Medial_pterygoid_plate", "Medial pterygoid plate", "Lame médiale du processus ptérygoïde"], ["Pterygoid_hamulus", "Pterygoid hamulus", "Hamulus ptérygoïdien"]
+  ],
+  "Mandible": [
+    ["Mental_protuberance", "Mental protuberance", "Protubérance mentonnière"], ["Mental_foramen", "Mental foramen", "Foramen mentonnier"],
+    ["Body_of_mandible", "Body", "Corps"], ["Oblique_line_of_mandible", "Oblique line", "Ligne oblique"], ["Mylohyoid_line", "Mylohyoid line", "Ligne mylo-hyoïdienne"]
+  ],
+  "Hyoid bone": [
+    ["Body_of_hyoid_bone", "Body", "Corps"], ["Greater_horn_of_hyoid_bone", "Greater horn", "Grande corne"], ["Lesser_horn_of_hyoid_bone", "Lesser horn", "Petite corne"]
+  ],
+  "Thyroid cartilage": [
+    ["Laryngeal_prominence", "Laryngeal prominence (Adam's apple)", "Proéminence laryngée (pomme d'Adam)"],
+    ["Superior_horn_of_thyroid_cartilage", "Superior horn", "Corne supérieure"], ["Inferior_horn_of_thyroid_cartilage", "Inferior horn", "Corne inférieure"],
+    ["Oblique_line_of_thyroid_cartilage", "Oblique line", "Ligne oblique"]
+  ],
+  "Cricoid cartilage": [
+    ["Arch_of_cricoid_cartilage", "Arch", "Arc"], ["Lamina_of_cricoid_cartilage", "Lamina", "Lame"]
+  ],
+  "Atlas": [
+    ["Anterior_arch_of_atlas", "Anterior arch", "Arc antérieur"], ["Posterior_arch_of_atlas", "Posterior arch", "Arc postérieur"],
+    ["Lateral_mass", "Lateral mass", "Masse latérale"], ["Groove_for_vertebral_artery", "Groove for the vertebral artery", "Sillon de l'artère vertébrale"]
+  ],
+  "Axis": [
+    ["Dens_axis", "Dens", "Dent"]
+  ],
+  " vertebra": [
+    ["Spinous_process", "Spinous process", "Processus épineux"], ["Transverse_process", "Transverse process", "Processus transverse"], ["Vertebral_body", "Body", "Corps"],
+    ["Lamina_of_vertebral_arch", "Lamina", "Lame"], ["Pedicle_of_vertebral_arch", "Pedicle", "Pédicule"],
+    ["Superior_articular_process_of_vertebra", "Superior articular process", "Processus articulaire supérieur"],
+    ["Foramen_transversarium", "Foramen transversarium", "Foramen transversaire"]
+  ],
+  "Manubrium": [
+    ["Sternal_angle", "Sternal angle", "Angle sternal"], ["Clavicular_notch", "Clavicular notch", "Incisure claviculaire"]
+  ],
+  " rib": [
+    ["Head_of_rib", "Head", "Tête"], ["Neck_of_rib", "Neck", "Col"], ["Tubercle_of_rib", "Tubercle", "Tubercule"], ["Angle_of_rib", "Angle", "Angle"],
+    ["Costal_groove", "Costal groove", "Sillon costal"]
+  ]
+}

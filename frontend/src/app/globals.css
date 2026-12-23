@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-display);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-medical: var(--medical);
+  --color-sport: var(--sport);
+  --color-health: var(--health);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* The interface is light only, so there is one set of colours. */
+:root {
+  --background: #deeae7;
+  --foreground: #15302d;
+  --card: #ffffff;
+  --card-foreground: #15302d;
+  --popover: #ffffff;
+  --popover-foreground: #15302d;
+  --primary: #15443f;
+  --primary-foreground: #ffffff;
+  --secondary: #cfe0dc;
+  --secondary-foreground: #15302d;
+  --muted: #edf4f2;
+  --muted-foreground: #425c58;
+  --accent: #cfe0dc;
+  --accent-foreground: #15302d;
+  --destructive: #b3261e;
+  --border: #bfd3ce;
+  --input: #9db8b2;
+  --ring: #15443f;
+  --radius: 0.625rem;
+  /* The three sides of the app. Each one colours its own content and nothing else. */
+  --medical: #1d5fa6;
+  --sport: #b84a00;
+  --health: #1b7848;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+    color-scheme: light;
+    scrollbar-width: thin;
+    scrollbar-color: #9db8b2 transparent;
+  }
+  h1, h2, h3 {
+    @apply font-heading;
+  }
+}
+
+@utility viewer {
+  background: radial-gradient(circle at 50% 38%, #f7fbfa, #c4d9d4 85%);
+}
+
+/* Sets the colour that `text-side`, `bg-side` and `border-side` use inside an element. */
+@utility side-* {
+  --side: --value(--color-*);
+}
+@utility text-side {
+  color: var(--side);
+}
+@utility bg-side {
+  background: var(--side);
+}
+@utility bg-side-soft {
+  background: color-mix(in srgb, var(--side) 9%, white);
+}
