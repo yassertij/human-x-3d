@@ -2,6 +2,10 @@
 
 Interactive 3D anatomy for medical education, sport and health, in the browser. A woman's body (2,483 parts) and a man's body (2,467 parts), every part selectable, in French and English.
 
+[![Watch the demo: the 3D heart beating, with a play button](docs/images/demo.webp)](docs/demo.mp4)
+
+**[Watch the demo](docs/demo.mp4)** (1 min 21, in French, with voice and captions). The voice is synthetic: Piper, trained on the SIWIS data, CC BY 4.0.
+
 ![Home page: "Your body, muscle by muscle", with a woman's and a man's body side by side](docs/images/home.webp)
 
 > For education only. This is not a medical device, and **no health professional has reviewed the content**.
