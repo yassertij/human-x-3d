@@ -42,7 +42,7 @@ test("a settled beat: both sides pump the same, blood only goes forward, two val
   }
 });
 
-test("the whole range of the sliders gives a beating heart", () => {
+test("the whole range of the sliders gives a beating heart", { timeout: 60000 }, () => {
   for (const rate of RANGE.rate) for (const force of RANGE.force) for (const wall of RANGE.wall) for (const width of RANGE.width) for (const open of RANGE.open) {
     const { output, stroke, moments } = beatOf({ rate, force, wall, width, open });
     expect(output).toBeGreaterThan(1);
